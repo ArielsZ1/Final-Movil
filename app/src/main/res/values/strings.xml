@@ -1,0 +1,10 @@
+<resources>
+<string name="app_name">Formulario</string>
+
+    <string-array name="filter_options">
+        <item>Todas las tareas</item>
+        <item>Tareas completadas</item>
+        <item>Tareas pendientes</item>
+    </string-array>
+
+</resources>
